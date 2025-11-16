@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Odev5-Muhasebe-MaasPrimSuite">
+
+    <parameter name="id"            value="1" />
+    <parameter name="ad"            value="Ali" />
+    <parameter name="calisilanGun"  value="27" />
+    <parameter name="beklenenMaas"  value="65000" />
+
+    <test name="MaasPrimTestleri">
+        <classes>
+            <class name="com.rd.MuhasebeDepartmaniTest" />
+        </classes>
+    </test>
+
+</suite>
